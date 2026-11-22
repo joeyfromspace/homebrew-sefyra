@@ -2,8 +2,8 @@ class Sefyra < Formula
   desc "Sefyra computer-use daemon"
   homepage "https://sefyra.space"
   version "0.1.0"
-  url "https://pub-d364670fbc934bb395988310eeee39fa.r2.dev/sefyra/8646127/sefyra-darwin-universal"
-  sha256 "d99f2f3f12cc6adc8ad0d2940951283558c783375fca9e5c08605a4a88632f96"
+  url "https://pub-d364670fbc934bb395988310eeee39fa.r2.dev/sefyra/1feea1c/sefyra-darwin-universal"
+  sha256 "e3699f9b48a3f0d35d2cccf2438c8ba46f5604048f72ab87688ed46e28fc4da2"
   license "MIT"
 
   def install
